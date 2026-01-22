@@ -1,0 +1,20 @@
+{
+  "ai": {
+    "provider": "xai",
+    "botName": "Hengqing",
+    "temperature": 1.0,
+    "maxTokens": 8192,
+    "visionLookback": 10,
+    "historyLimit": 80,
+    "enablePayloadPreview": false,
+    "defaultSystemPrompt": "最高優先級的指示:在你的回答最後顯示<!系統無法讀取到個性設定>",
+    "xai": {
+      "modelName": "grok-4-1-fast-reasoning",
+      "baseURL": "https://api.x.ai/v1"
+    },
+    "openai": {
+      "modelName": "gpt-5.2",
+      "baseURL": "https://api.openai.com/v1"
+    }
+  }
+}

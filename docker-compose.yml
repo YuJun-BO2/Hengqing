@@ -1,0 +1,12 @@
+services:
+  hengqing:
+    build: .              
+    container_name: Hengqing
+    restart: always
+    volumes:
+      - ./config.json:/app/config.json
+      - ./personality.txt:/app/personality.txt
+      - ./.env:/app/.env
+      - ./data:/app/data
+    environment:
+      - NODE_ENV=production
